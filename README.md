@@ -4,6 +4,10 @@ A hardware-inspired, sample-powered TR-808 drum machine that runs entirely in th
 
 **Live app:** https://pbojinov.github.io/tr808.js/
 
+![TR-808 Rhythm Workstation — Hardware Console edition](docs/console.png)
+
+![TR-808 Rhythm Workstation — Grid / Mixer edition](docs/grid.png)
+
 ## Highlights
 
 - **Monolithic hardware faceplate** — dark anodized chassis, matte charcoal upper deck, brushed gunmetal lower deck, copper datum rule, corner screws and etched spec plate. No stock inputs: every knob, fader, seven-segment VFD digit, OLED readout, step key and transport button is purpose-built.
